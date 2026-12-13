@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#073b2e">
+  <title>PLAYORA — Music Beyond Boundaries</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-view="home" aria-label="Playora home">
+        <span class="brand-mark">♫</span><span>PLAY<span>ORA</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-view="home"><span>⌂</span> Home</button>
+        <button class="nav-link" data-view="explore"><span>◈</span> Explore</button>
+        <button class="nav-link" data-view="search"><span>⌕</span> Search</button>
+        <button class="nav-link" data-view="languages"><span>文</span> Languages</button>
+      </nav>
+      <div class="side-label">YOUR LIBRARY</div>
+      <nav class="main-nav">
+        <button class="nav-link" data-view="artists"><span>♙</span> Artists</button>
+        <button class="nav-link" data-view="albums"><span>▦</span> Albums</button>
+        <button class="nav-link" data-view="liked"><span>♡</span> Liked Songs</button>
+        <button class="nav-link" data-view="playlists"><span>☷</span> Playlists</button>
+      </nav>
+      <div class="sidebar-playlists">
+        <div class="side-label">YOUR PLAYLISTS</div>
+        <div id="sidebarPlaylists" class="playlist-links"><span class="muted small">Your playlists appear here</span></div>
+        <button class="create-playlist" id="createPlaylistSide">＋ Create playlist</button>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="mini-note"><span class="note-icon">✦</span><div><b>Your sound, your world.</b><small>Discover something new today.</small></div></div>
+        <button class="theme-toggle" id="themeToggle">☼ <span>Light appearance</span></button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="history-buttons"><button aria-label="Go back" id="goBack">‹</button><button aria-label="Go forward" id="goForward">›</button></div>
+        <div class="top-search" id="topSearch"><span>⌕</span><input id="globalSearch" type="search" placeholder="What do you want to listen to?" autocomplete="off"><kbd>⌘ K</kbd></div>
+        <div class="top-actions"><button class="upgrade-pill" id="aboutButton">About Playora</button><button class="avatar" title="Guest profile">P</button></div>
+      </header>
+
+      <section class="view active" id="homeView">
+        <div class="hero">
+          <div class="hero-copy"><span class="eyebrow"><i></i> YOUR DAILY SOUNDTRACK</span><h1>Every mood.<br><em>Every melody.</em></h1><p>From local favourites to global sensations — find the sound that feels like you.</p><div class="hero-actions"><button class="primary-btn" id="surpriseMe">▶ Surprise me</button><button class="ghost-btn" data-jump="explore">Explore music <span>↗</span></button></div></div>
+          <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-disc"><span>♫</span></div><div class="floating-tag tag-one">✦ YOUR VIBE</div><div class="floating-tag tag-two">PLAY IT LOUD</div><div class="hero-equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="hero-glow"></div>
+        </div>
+        <div class="quick-grid" id="quickGrid">
+          <button class="quick-card quick-purple" data-mood="Chill"><span>☁</span><b>Chill mode</b><small>Slow it down</small></button>
+          <button class="quick-card quick-pink" data-mood="Romantic"><span>♡</span><b>Love notes</b><small>Feel everything</small></button>
+          <button class="quick-card quick-blue" data-mood="Workout"><span>⚡</span><b>Power up</b><small>Find your energy</small></button>
+          <button class="quick-card quick-orange" data-mood="Party"><span>✺</span><b>Party mode</b><small>Turn it up</small></button>
+        </div>
+        <section class="content-section"><div class="section-heading"><div><span class="eyebrow">MADE FOR YOUR MOMENTS</span><h2>Made for your mood</h2></div><button class="text-link" data-jump="explore">See all <span>→</span></button></div><div class="card-grid" id="moodCards"></div></section>
+        <section class="content-section"><div class="section-heading"><div><span class="eyebrow">ON REPEAT</span><h2>Popular right now</h2></div><button class="text-link" data-jump="explore">Discover more →</button></div><div class="album-grid" id="popularGrid"></div></section>
+        <section class="content-section"><div class="section-heading"><div><span class="eyebrow">A WORLD OF SOUND</span><h2>Explore by language</h2></div><button class="text-link" data-jump="languages">All languages →</button></div><div class="language-grid" id="homeLanguages"></div></section>
+        <section class="content-section"><div class="section-heading"><div><span class="eyebrow">FRESH FINDS</span><h2>Recently added</h2></div></div><div class="track-list" id="homeTracks"></div></section><section class="content-section"><div class="section-heading"><div><span class="eyebrow">BOLLYWOOD NOW</span><h2>Recent Bollywood hits</h2></div></div><p class="muted small">A regularly updated playlist embed. Select a song in the player to listen where playback is available.</p><iframe class="bollywood-frame" src="https://open.spotify.com/embed/playlist/2O5Z4LSwxQq2PCd8ZuR0xD?utm_source=generator&theme=0" title="Latest Bollywood Hits 2026" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></section>
+      </section>
+
+      <section class="view" id="exploreView"><div class="page-heading"><span class="eyebrow">FIND YOUR NEXT FAVOURITE</span><h1>Explore <em>music.</em></h1><p>Browse moods, genres and sounds from around the world.</p></div><div class="filter-row" id="genreFilters"></div><div class="album-grid roomy" id="exploreGrid"></div></section>
+      <section class="view" id="searchView"><div class="page-heading"><span class="eyebrow">A SONG IS JUST A SEARCH AWAY</span><h1>Search <em>Playora.</em></h1><div class="large-search"><span>⌕</span><input id="pageSearch" type="search" placeholder="Songs, artists, albums or languages..."></div></div><div class="section-heading"><h2 id="searchHeading">Try searching for a vibe</h2></div><div class="track-list" id="searchResults"></div></section>
+      <section class="view" id="languagesView"><div class="page-heading"><span class="eyebrow">ROOTED HERE. HEARD EVERYWHERE.</span><h1>Music has <em>no borders.</em></h1><p>Explore India's scheduled languages and sounds from across the globe.</p></div><div class="language-grid language-grid-large" id="allLanguages"></div></section>
+      <section class="view" id="artistsView"><div class="page-heading"><span class="eyebrow">THE VOICES BEHIND THE VIBE</span><h1>Featured <em>artists.</em></h1><p>Discover artists across genres and languages. Select an artist to see their popular songs and listening options.</p></div><div class="artist-grid" id="artistGrid"></div></section>
+      <section class="view" id="albumsView"><div class="page-heading"><span class="eyebrow">COVER TO COVER</span><h1>Album <em>world.</em></h1></div><div class="album-grid roomy" id="albumPageGrid"></div></section>
+      <section class="view" id="likedView"><div class="page-heading"><span class="eyebrow">THE ONES YOU LOVE</span><h1>Liked <em>songs.</em></h1><p>Your personal collection, all in one place.</p></div><div class="track-list" id="likedTracks"></div></section>
+      <section class="view" id="playlistsView"><div class="page-heading playlist-heading"><div><span class="eyebrow">YOUR PERSONAL SOUNDTRACKS</span><h1>Your <em>playlists.</em></h1><p>Collections for every version of you.</p></div><button class="primary-btn" id="createPlaylistMain">＋ New playlist</button></div><div class="playlist-grid" id="playlistGrid"></div></section>
+      <footer class="footer"><span class="footer-logo">♫ PLAYORA</span><span>Music Beyond Boundaries.</span><span class="footer-right">Made with ♡ for music lovers</span></footer>
+    </main>
+  </div>
+
+  <div class="player-bar" id="playerBar">
+    <div class="now-playing"><div class="cover-thumb" id="currentCover"><span>♫</span></div><div class="now-meta"><b id="currentTitle">Choose a track</b><small id="currentArtist">Your next favourite is waiting</small></div><button class="like-btn" id="currentLike" title="Like song">♡</button></div>
+    <div class="player-center"><div class="player-controls"><button id="shuffleBtn" title="Shuffle">⤨</button><button id="prevBtn" title="Previous">|◀</button><button class="play-btn" id="playBtn" title="Play">▶</button><button id="nextBtn" title="Next">▶|</button><button id="repeatBtn" title="Repeat">↻</button></div><div class="progress-row"><span id="currentTime">0:00</span><input type="range" id="progress" min="0" max="100" value="0" aria-label="Track progress"><span id="totalTime">0:00</span></div></div>
+    <div class="player-extra"><button id="lyricsBtn" title="Lyrics">♫ Lyrics</button><button id="queueBtn" title="Queue">☷</button><span>♫</span><input type="range" id="volume" min="0" max="1" step="0.01" value="0.75" aria-label="Volume"></div>
+  </div>
+  <audio id="audio" preload="metadata"></audio>
+
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="playlistDialog" class="modal"><form method="dialog" id="playlistForm"><button class="modal-close" value="cancel" aria-label="Close">×</button><span class="eyebrow">MAKE IT YOURS</span><h2>Create a playlist</h2><p>Give your collection a name.</p><input id="playlistName" maxlength="35" placeholder="e.g. Late night drives" required><div class="modal-actions"><button class="ghost-btn" value="cancel">Cancel</button><button class="primary-btn" id="savePlaylist" value="default">Create playlist</button></div></form></dialog>
+  <dialog id="queueDialog" class="modal queue-modal"><form method="dialog"><button class="modal-close" value="cancel">×</button><span class="eyebrow">UP NEXT</span><h2>Your queue</h2><div id="queueList" class="track-list"></div></form></dialog>
+  <dialog id="aboutDialog" class="modal"><form method="dialog"><button class="modal-close" value="cancel">×</button><span class="brand modal-brand">♫ PLAY<span>ORA</span></span><h2>Music Beyond Boundaries.</h2><p>Playora is a student-built music player concept celebrating Indian regional music and sounds from around the world.</p><p class="small muted">The bottom player contains sample audio for demonstration. Commercial songs are played through official Spotify or YouTube Music services, which control full-track access. Lyrics for copyrighted songs open through an external lyrics provider.</p><button class="primary-btn full-btn" value="cancel">Sounds good</button></form></dialog>
+
+
+  <dialog id="artistDialog" class="modal artist-modal">
+    <form method="dialog">
+      <button class="modal-close" value="cancel" aria-label="Close">×</button>
+      <div id="artistDialogContent"></div>
+    </form>
+  </dialog>
+  <dialog id="lyricsDialog" class="modal lyrics-modal">
+    <form method="dialog">
+      <button class="modal-close" value="cancel" aria-label="Close">×</button>
+      <span class="eyebrow">SING ALONG</span>
+      <h2 id="lyricsTitle">Lyrics</h2>
+      <p id="lyricsArtist" class="muted"></p>
+      <div id="lyricsText" class="lyrics-text"></div>
+      <p class="small muted">For copyrighted songs, Playora opens an external lyrics provider instead of reproducing full lyrics without permission.</p>
+      <a id="lyricsSearchLink" class="lyrics-search-link" target="_blank" rel="noopener">Find licensed lyrics ↗</a>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

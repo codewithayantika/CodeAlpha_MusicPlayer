@@ -1,143 +1,19 @@
-# CodeAlpha_MusicPlayer
-A stylish, responsive JavaScript music player featuring Indian &amp; international artists, Bollywood hits, playlists, music discovery, and an ocean-inspired green and blue design. 
-# 🎵 PLAYORA – Music Beyond Boundaries
+# PLAYORA — Music Beyond Boundaries
 
-**Explore Music. Discover Artists. Feel Every Beat.**
+A responsive, student-built music discovery website with a deep ocean-blue and dark-green theme.
 
-PLAYORA is a stylish, responsive music discovery and player website built using HTML, CSS, and JavaScript. It brings Indian and international music together in one place, offering users an enjoyable way to explore artists, discover popular songs, and access their favourite music.
+## Features
+- Artist directory including Indian, Bengali, Assamese, Punjabi, Odia and international artists.
+- Artist portrait thumbnails are requested from Wikipedia's public summary API when available; initials remain as a fallback.
+- Artist profiles include Spotify artist embeds where an artist ID is configured, plus direct Spotify, YouTube Music and lyrics-provider links. Artist profile photos reuse the directory portrait when available and show a generated initials portrait if no reliable photo is available.
+- A recent Bollywood playlist is embedded from Spotify and can be refreshed by changing its playlist URL in `index.html`.
+- Search, language browsing, likes, playlists, queue, lyrics panel and responsive layout.
 
-The website features a beautiful **dark green and ocean-blue theme**, modern typography, and a user-friendly interface designed for both desktop and mobile devices.
+## Important playback note
+PLAYORA does not host or copy commercial recordings. The custom bottom player contains short demo/sample audio only. Commercial tracks play through Spotify's official embed or external Spotify/YouTube Music pages. Song lyrics open through Musixmatch search; complete copyrighted lyrics are not copied into this student project. Playback, track availability, advertisements and sign-in requirements are controlled by those services and may vary by account, device and region. No website can guarantee uninterrupted playback of every copyrighted song without the appropriate music licences and provider access.
 
-## ✨ Features
+## Run locally
+Open `index.html` in a browser, or use VS Code Live Server. An internet connection is needed for fonts, artist portraits, Spotify embeds and external music services.
 
-- 🎧 **Music Discovery:** Explore songs from Indian and international music artists.
-- 🎤 **Artist Profiles:** Discover popular singers, bands, and musicians with profile pictures.
-- 🌍 **Multiple Languages:** Explore Bollywood, Bengali, Punjabi, Odia, Tamil, Telugu, English, and other music categories.
-- 🎶 **Bollywood Hits:** Discover popular and recent Bollywood songs.
-- 🔎 **Search Function:** Find artists and songs easily.
-- ❤️ **Liked Songs:** Keep track of favourite music.
-- 📂 **Playlists:** Organise and explore music collections.
-- 📝 **Lyrics:** Access available song lyrics through supported lyrics services.
-- ▶️ **Music Integration:** Access music through Spotify embeds and official music links.
-- 📱 **Responsive Design:** Enjoy the website on laptops, tablets, and mobile phones.
-- 🎨 **Modern Interface:** Stylish dark ocean-blue and deep-green colour combination.
-
-## 🎤 Featured Artists
-
-### Indian Artists
-- Arijit Singh
-- Shreya Ghoshal
-- Sunidhi Chauhan
-- Neeti Mohan
-- Shilpa Rao
-- A. R. Rahman
-- Diljit Dosanjh
-- Pritam
-- Shaan
-- Vishal–Shekhar
-- Zubeen Garg
-- Papon
-- Anupam Roy
-- Somlata Acharyya
-- Lagnajita Chakraborty
-- Rito Riba
-
-### International Artists
-- Taylor Swift
-- Halsey
-- Billie Eilish
-- Justin Bieber
-- The Chainsmokers
-- One Direction
-- Harry Styles
-- Zayn Malik
-- Louis Tomlinson
-- Coldplay
-- BTS
-- Bruno Mars
-- Dua Lipa
-- Adele
-- Ed Sheeran
-- The Weeknd
-
-## 🛠️ Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website structure |
-| CSS3 | Styling and responsive design |
-| JavaScript (ES6+) | Functionality and interactivity |
-| Spotify Embeds | Music integration |
-| YouTube Music | Official music discovery |
-| Lyrics Services | Access to available lyrics |
-
-## 📁 Project Structure
-
-```text
-PLAYORA/
-│
-├── index.html
-├── style.css
-├── script.js
-├── assets/
-│   ├── images/
-│   └── audio/
-│
-└── README.md
-```
-
-*Note: The actual folder structure may vary depending on the project version.*
-
-## 🚀 How to Run the Project
-
-1. Download or clone this repository.
-2. Extract the project files.
-3. Open the PLAYORA folder in Visual Studio Code.
-4. Open `index.html`.
-5. Run the website using the Live Server extension.
-6. Explore artists, songs, playlists, and music features.
-
-## 📱 Responsive Compatibility
-
-PLAYORA is designed to work across:
-- Desktop computers
-- Laptops
-- Tablets
-- Android and iOS smartphones
-
-## 🎼 Music and Lyrics Information
-
-PLAYORA provides music discovery and access to supported music platforms.
-
-- Spotify embeds and official music links are used for commercial music.
-- YouTube Music can be used to discover official songs.
-- Lyrics are accessed through supported external lyrics services.
-- Playback availability, audio quality, and full-song access depend on the respective music service, account, and region.
-- Demo audio may be included for testing the player interface.
-
-## 🎯 Project Objective
-
-The main objective of PLAYORA is to develop an interactive and responsive music website while demonstrating practical knowledge of HTML, CSS, JavaScript, API integration, responsive web design, and dynamic user interfaces.
-
-## 🔮 Future Improvements
-
-- Improved music streaming integration.
-- More artist profiles and photographs.
-- Expanded multilingual music library.
-- Better playlist management.
-- Enhanced lyrics integration.
-- Improved search and music recommendations.
-- Additional accessibility and mobile features.
-
-## 👩‍💻 Developer
-
-**Project Name:** PLAYORA – Music Beyond Boundaries  
-**Project Type:** Music Player Web Application  
-**Technology:** HTML, CSS, JavaScript  
-**Purpose:** Web Development Project
-
----
-
-### 💚 Explore Music. Discover Artists. Feel Every Beat. 🎧
-
-*PLAYORA – Where Music Connects Everyone.*
+## Deployment
+Upload the contents of this folder to a GitHub repository and enable GitHub Pages from the repository's Pages settings.
